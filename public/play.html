@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>糰子快答｜加入</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="page-play">
+  <p class="conn" data-testid="conn" hidden><b data-testid="conn-text">連線中斷，重新連線中…</b></p>
+  <form class="join" data-testid="join-form">
+    <p class="mark">糰子快答</p>
+    <p>房間 <strong data-testid="room-label"></strong></p>
+    <label>暱稱
+      <input data-testid="nickname" name="nickname" autocomplete="nickname" maxlength="12" enterkeyhint="done">
+    </label>
+    <button type="button" class="primary" data-testid="join">加入</button>
+    <p class="alert" data-testid="join-error" hidden role="alert"></p>
+  </form>
+  <main class="phone" data-testid="phone" hidden>
+    <div class="mascot" data-testid="creature" hidden></div>
+    <p class="mine" data-testid="my-nickname"></p>
+    <p class="count" data-testid="countdown" hidden></p>
+    <h1 data-testid="prompt"></h1>
+    <div class="timebar" data-testid="timebar" hidden><i></i></div>
+    <p class="change-hint" data-testid="change-hint" hidden>可在時間結束前更改</p>
+    <form class="chat-row" data-testid="chat-row" hidden>
+      <input data-testid="chat-input" maxlength="30" placeholder="說點什麼…" enterkeyhint="send" autocomplete="off">
+      <button type="submit" data-testid="chat-send" disabled>送出</button>
+    </form>
+    <p class="chat-toast" data-testid="chat-toast" hidden></p>
+    <div class="options" data-testid="options"></div>
+    <section class="result" data-testid="result" hidden></section>
+    <p class="status" data-testid="status" role="status"></p>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/mochi.js"></script>
+  <script src="/js/shapes.js"></script>
+  <script src="/js/play.js"></script>
+</body>
+</html>

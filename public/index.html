@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>糰子快答 MochiQuiz</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="page-home">
+  <main class="home">
+    <header class="brand">
+      <p class="mark">糰子快答</p>
+      <h1>MochiQuiz</h1>
+      <p class="lead">課堂即時選擇題。老師投影，學生用手機加入。</p>
+    </header>
+    <section class="card join-card">
+      <h2>加入教室</h2>
+      <div class="code-boxes" data-testid="code-boxes">
+        <input data-testid="code-box" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="one-time-code" aria-label="房間碼第 1 位">
+        <input data-testid="code-box" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="房間碼第 2 位">
+        <input data-testid="code-box" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="房間碼第 3 位">
+        <input data-testid="code-box" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="房間碼第 4 位">
+        <input data-testid="code-box" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="房間碼第 5 位">
+        <input data-testid="code-box" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="房間碼第 6 位">
+      </div>
+      <button type="button" class="primary" data-testid="join-code">加入</button>
+      <p class="alert" data-testid="join-error" hidden role="alert"></p>
+    </section>
+    <section class="card teacher-card">
+      <h2>我是老師</h2>
+      <p>載入示範題後開房。開房之後不能再改題。</p>
+      <div class="row">
+        <button type="button" class="secondary" data-testid="load-demo">載入示範題</button>
+        <label class="file">匯入題組<input type="file" accept="application/json,.json" data-testid="import-file"></label>
+        <button type="button" class="primary" data-testid="open-room" disabled>開房</button>
+      </div>
+      <p data-testid="teacher-msg">題組是空的</p>
+      <ol data-testid="question-list"></ol>
+      <a data-testid="resume-host" hidden>回到進行中的教室</a>
+    </section>
+  </main>
+  <script src="/js/home.js"></script>
+</body>
+</html>

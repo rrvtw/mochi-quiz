@@ -1,0 +1,23 @@
+{
+  "base": "http://127.0.0.1:42595",
+  "students": 40,
+  "roomCode": "914644",
+  "joinUrl": "https://class.example.edu/j/914644",
+  "joined": 40,
+  "uniqueSlots": 40,
+  "firstType": "ox",
+  "preRevealLeaks": 0,
+  "burstMs": 47,
+  "accepted": 40,
+  "hostAnswered": 40,
+  "hostDenom": 40,
+  "hostSawChoices": 40,
+  "duplicates": 40,
+  "answeredAfterDuplicate": 40,
+  "resumed": true,
+  "restoredAnswer": true,
+  "revealCorrect": "O",
+  "lateStatus": "duplicate",
+  "studentCannotHost": true,
+  "lateJoinStatus": "late"
+}

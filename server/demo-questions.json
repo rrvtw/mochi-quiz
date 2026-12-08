@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "packId": "mochi-demo-zh-hant-001",
+  "title": "糰子快答示範題",
+  "locale": "zh-Hant",
+  "description": "課堂示範與驗收用繁中題組，O／X 與 ABCD 各四題。",
+  "questions": [
+    {
+      "id": "demo-q01",
+      "type": "ox",
+      "prompt": "冰是水的固態。",
+      "options": [
+        { "id": "O", "label": "O" },
+        { "id": "X", "label": "X" }
+      ],
+      "correctOptionId": "O",
+      "timeLimitSec": 15,
+      "explanation": "水在冰點以下會結成固態的冰，液態是水、氣態是水蒸氣。"
+    },
+    {
+      "id": "demo-q02",
+      "type": "abcd",
+      "prompt": "下列哪一座是臺灣最高的山？",
+      "options": [
+        { "id": "A", "label": "玉山" },
+        { "id": "B", "label": "雪山" },
+        { "id": "C", "label": "阿里山" },
+        { "id": "D", "label": "合歡山" }
+      ],
+      "correctOptionId": "A",
+      "timeLimitSec": 20,
+      "explanation": "玉山主峰海拔約 3,952 公尺，是臺灣也是東北亞第一高峰。"
+    },
+    {
+      "id": "demo-q03",
+      "type": "ox",
+      "prompt": "企鵝是哺乳類動物。",
+      "options": [
+        { "id": "O", "label": "O" },
+        { "id": "X", "label": "X" }
+      ],
+      "correctOptionId": "X",
+      "timeLimitSec": 12,
+      "explanation": "企鵝是鳥類，雖然不會飛，但仍是用卵繁殖的鳥。"
+    },
+    {
+      "id": "demo-q04",
+      "type": "abcd",
+      "prompt": "「床前明月光」的下一句是什麼？",
+      "options": [
+        { "id": "A", "label": "疑是地上霜" },
+        { "id": "B", "label": "舉頭望明月" },
+        { "id": "C", "label": "低頭思故鄉" },
+        { "id": "D", "label": "春風不度玉門關" }
+      ],
+      "correctOptionId": "A",
+      "timeLimitSec": 20,
+      "explanation": "李白〈靜夜思〉：「床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。」"
+    },
+    {
+      "id": "demo-q05",
+      "type": "ox",
+      "prompt": "公曆閏年的 2 月有 29 天。",
+      "options": [
+        { "id": "O", "label": "O" },
+        { "id": "X", "label": "X" }
+      ],
+      "correctOptionId": "O",
+      "timeLimitSec": 15,
+      "explanation": "閏年 2 月有 29 天，平年則是 28 天。"
+    },
+    {
+      "id": "demo-q06",
+      "type": "abcd",
+      "prompt": "光的三原色是紅、綠，還有哪一個？",
+      "options": [
+        { "id": "A", "label": "黃" },
+        { "id": "B", "label": "藍" },
+        { "id": "C", "label": "白" },
+        { "id": "D", "label": "紫" }
+      ],
+      "correctOptionId": "B",
+      "timeLimitSec": 20,
+      "explanation": "光的三原色是紅、綠、藍（RGB）。黃是色料混合中常見的原色之一，不是光的三原色。"
+    },
+    {
+      "id": "demo-q07",
+      "type": "ox",
+      "prompt": "QR Code 只能用有連接 Wi-Fi 的手機掃描開啟。",
+      "options": [
+        { "id": "O", "label": "O" },
+        { "id": "X", "label": "X" }
+      ],
+      "correctOptionId": "X",
+      "timeLimitSec": 15,
+      "explanation": "只要手機連得上該網址即可，行動數據也可以。加入糰子快答不必只靠教室 Wi-Fi。"
+    },
+    {
+      "id": "demo-q08",
+      "type": "abcd",
+      "prompt": "在一個標準大氣壓下，純水的沸點大約是攝氏幾度？",
+      "options": [
+        { "id": "A", "label": "0 度" },
+        { "id": "B", "label": "37 度" },
+        { "id": "C", "label": "100 度" },
+        { "id": "D", "label": "212 度" }
+      ],
+      "correctOptionId": "C",
+      "timeLimitSec": 25,
+      "explanation": "標準大氣壓下純水沸點約為 100°C。0°C 是冰點，37°C 接近人體溫度，212 是華氏的沸點數字。"
+    }
+  ]
+}

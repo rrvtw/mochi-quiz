@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>糰子快答｜教室</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="page-host" data-phase="lobby">
+  <div data-testid="host-denied" hidden class="denied">
+    <h1>這個頁面只有老師能用</h1>
+    <a href="/">我是學生，輸入房間碼</a>
+  </div>
+  <div data-testid="host-app" class="host-app">
+    <div class="stage-wrap" data-testid="stage-wrap">
+      <canvas id="stage3d" data-testid="stage-canvas"></canvas>
+      <div id="stage2d" class="stage2d" hidden></div>
+      <div class="overlay">
+        <header class="topbar">
+          <span class="brand">糰子快答</span>
+          <span class="room" data-testid="room-code"></span>
+          <span class="qn" data-testid="qnum"></span>
+        </header>
+        <h1 class="prompt" data-testid="prompt"></h1>
+        <div class="clock" data-testid="clock" hidden></div>
+        <div class="countbar" data-testid="countbar"></div>
+        <div id="danmaku" class="danmaku" data-testid="danmaku"></div>
+        <div id="stage-labels" class="stage-labels"></div>
+        <p class="ready" data-testid="ready" hidden>預備</p>
+        <p class="correct" data-testid="correct-banner" hidden></p>
+        <aside class="top5" data-testid="top5" hidden></aside>
+        <section class="board" data-testid="leaderboard" hidden></section>
+        <div class="qr-card">
+          <img data-testid="qr" alt="加入用 QR Code" width="520" height="520">
+          <p class="room-code qr-room"></p>
+          <p data-testid="join-url" class="join-url"></p>
+        </div>
+      </div>
+      <p class="conn" data-testid="conn" hidden><b data-testid="conn-text">連線中斷，重新連線中…</b><span data-testid="conn-note" hidden>尚未連線，恢復後會送出</span></p>
+    </div>
+    <aside class="drawer" data-testid="nickname-list" hidden></aside>
+    <footer class="hostbar" data-testid="hostbar">
+      <span class="answered" data-testid="answered-count"></span>
+      <span class="sp"></span>
+      <button type="button" class="ghost on" data-testid="chat-toggle">彈幕</button>
+      <button type="button" class="ghost" data-testid="names-toggle">學生名單</button>
+      <div class="seg" data-testid="movement-toggle">
+        <button type="button" data-mode="live">即時跑位</button>
+        <button type="button" data-mode="deferred">時間到才跑</button>
+      </div>
+      <button type="button" class="danger" data-testid="end-class" hidden>結束課堂</button>
+      <button type="button" class="primary" data-testid="start">開始</button>
+      <button type="button" class="danger" data-testid="close" hidden>提前結束本題</button>
+      <button type="button" class="primary" data-testid="next" hidden>下一題</button>
+      <button type="button" class="primary" data-testid="leave" hidden>離開</button>
+    </footer>
+    <div class="confirm" data-testid="confirm" hidden>
+      <p data-testid="confirm-text"></p>
+      <button type="button" data-testid="confirm-cancel">取消</button>
+      <button type="button" class="primary" data-testid="confirm-ok">確定</button>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/mochi.js"></script>
+  <script src="/stage-layout.js"></script>
+  <script src="/pack.js"></script>
+  <script type="module" src="/js/host.js"></script>
+</body>
+</html>
